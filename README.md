@@ -52,7 +52,7 @@ The OttoDIY library includes a calibration sketch to set servo zero positions:
 1. Open `File` → `Examples` → `OttoDIYLib` → `Otto_calibration`
 2. Upload to Arduino Nano
 3. After uploading, open Tools → Serial Monitor. Set baud rate to 9600 (bottom-right dropdown)
-4. The sketch will print a menu and wait for keystrokes. Use the listed keys listed to adjust each servo such that the robot stands upright on a flat surface.
+4. The sketch will print a menu and wait for keystrokes. Use the listed keys to adjust each servo such that the robot stands upright on a flat surface.
 5. Save trim values to EEPROM
 
 ### 5. Use the Sketch
